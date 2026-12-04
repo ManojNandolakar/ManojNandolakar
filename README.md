@@ -1,98 +1,77 @@
 <p align="center">
-  <img src="./assets/gitskins-banner.webp" alt="Manoj Nandolakar GitSkins banner" width="100%" />
+  <img src="./assets/gitskins-banner.webp" alt="Manoj Nandolakar — GitSkins profile banner" width="100%">
 </p>
 
 <div align="center">
 
-# 🏙️ MANOJ NANDOLAKAR
+# Hey, I'm Manoj Nandolakar 👋
 
-### `AI / ML ENGINEER IN THE MAKING`
+### Computer Science Engineering Student | Aspiring AI & ML Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2800&pause=900&color=55E6C1&center=true&vCenter=true&width=700&height=55&lines=BUILDING+WITH+PYTHON;EXPLORING+MACHINE+LEARNING;COMPUTER+VISION+%7C+AI;WELCOME+TO+MY+PIXEL+WORLD" alt="Pixel-style typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=55E6C1&center=true&vCenter=true&width=650&lines=Building+with+Python;Exploring+Machine+Learning;Computer+Vision+%7C+Artificial+Intelligence;Learning+by+Building+Projects" alt="Animated typing introduction">
 
-<p>
-  <img src="https://img.shields.io/badge/ROLE-AI%20%26%20ML%20LEARNER-143D35?style=for-the-badge&labelColor=101820&color=55E6C1">
-  <img src="https://img.shields.io/badge/FOCUS-PYTHON-143D35?style=for-the-badge&labelColor=101820&color=55E6C1">
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-143D35?style=for-the-badge&labelColor=101820&color=55E6C1">
-</p>
-
-<a href="https://github.com/ManojNandolakar"><img src="https://img.shields.io/badge/GITHUB-111827?style=flat-square&logo=github&logoColor=white"></a>
-<a href="https://linkedin.com/in/manoj-nandolakar-1780723b7"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+[![GitHub](https://img.shields.io/badge/GitHub-ManojNandolakar-181717?style=for-the-badge&logo=github)](https://github.com/ManojNandolakar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/manoj-nandolakar-1780723b7)
 
 </div>
 
 ---
 
-## 🌆 PLAYER PROFILE
+## 🧑‍💻 About Me
 
-```text
-╔══════════════════════════════════════════════════════╗
-║  USER       : MANOJ NANDOLAKAR                      ║
-║  CLASS      : COMPUTER SCIENCE ENGINEERING STUDENT  ║
-║  QUEST      : BECOME AN AI / ML ENGINEER             ║
-║  CURRENT XP : PYTHON • ML FUNDAMENTALS • PROJECTS    ║
-║  NEXT LEVEL : DEEP LEARNING • COMPUTER VISION        ║
-╚══════════════════════════════════════════════════════╝
-```
+I'm a Computer Science Engineering diploma student interested in Artificial Intelligence and Machine Learning. I'm working toward becoming an ML Engineer by strengthening my fundamentals and building practical software projects.
 
-I'm a Computer Science Engineering diploma student building my foundations in Artificial Intelligence and Machine Learning. I learn by creating practical projects, testing ideas and improving the implementation.
+- 🐍 Learning Python and Machine Learning
+- 🤖 Interested in Artificial Intelligence and Deep Learning
+- 👁️ Exploring Computer Vision and Natural Language Processing
+- 🛠️ Building projects to turn concepts into working applications
 
-- 🐍 Strengthening Python and programming fundamentals
-- 🤖 Learning Machine Learning and AI
-- 👁️ Interested in Computer Vision, Deep Learning and NLP
-- 🧩 Building practical projects and experimenting with tools
+## 🧰 Tech Stack
 
-## 🧱 INVENTORY — TECH STACK
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,flask,opencv,sqlite,mysql,git,github,vscode&theme=dark" alt="Technologies and tools">
+</p>
 
-<div align="center">
+## 🚀 Featured Project
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,flask,opencv,sqlite,mysql,git,github,vscode&theme=dark" alt="Tech stack icons">
+### [WakeGuard](https://github.com/ManojNandolakar/WakeGuard)
 
-</div>
-
-## 🏗️ BUILT IN THIS CITY
-
-### 🚗 [WakeGuard](https://github.com/ManojNandolakar/WakeGuard)
-
-**Driver monitoring and drowsiness detection using computer vision.**
+A driver-monitoring and drowsiness-detection project built with computer vision.
 
 - Real-time facial and eye monitoring
 - Detects prolonged eye closure and yawning
 - Tracks head movement and driver-attention signals
 - Flask-based web interface and dashboard
 
-[![Open repository](https://img.shields.io/badge/OPEN%20PROJECT-WakeGuard-55E6C1?style=for-the-badge&labelColor=101820)](https://github.com/ManojNandolakar/WakeGuard)
+[![View WakeGuard](https://img.shields.io/badge/VIEW%20PROJECT-WakeGuard-55E6C1?style=for-the-badge&labelColor=101820)](https://github.com/ManojNandolakar/WakeGuard)
 
-## 📈 CITY ACTIVITY — GITHUB STATS
+## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ManojNandolakar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55E6C1&icon_color=F4C95D&text_color=E6EDF3" alt="Manoj's GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar&layout=compact&hide_border=true&bg_color=0D1117&title_color=55E6C1&text_color=E6EDF3" alt="Most used languages">
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ManojNandolakar&show_icons=true&hide_border=true&bg_color=101820&title_color=55E6C1&icon_color=F4C95D&text_color=EAF7F4" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar&layout=compact&hide_border=true&bg_color=101820&title_color=55E6C1&text_color=EAF7F4" alt="Top languages">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar&bg_color=0D1117&color=E6EDF3&line=55E6C1&point=F4C95D&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar&bg_color=101820&color=EAF7F4&line=55E6C1&point=F4C95D&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
+## 🏙️ 3D Contribution City
 
-</div>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution graph">
+</p>
 
-## 🏙️ MY 3D CONTRIBUTION CITY
-
-<div align="center">
-
-<!-- Generated daily by .github/workflows/profile-3d.yml -->
-<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D pixel-style GitHub contribution city" width="100%">
-
-</div>
+<p align="center">
+  <sub>The 3D contribution image is generated by the GitHub Actions workflow included in this repository. It appears after the workflow completes successfully.</sub>
+</p>
 
 ---
 
 <div align="center">
 
-```text
-      [ SAVE ]  [ BUILD ]  [ REPEAT ]
-```
+### `LEARN • BUILD • IMPROVE`
 
-**Thanks for visiting my little corner of GitHub.**
-
-<sub>One commit at a time. One level at a time. 🌱</sub>
+Thanks for visiting my GitHub profile!
 
 </div>
