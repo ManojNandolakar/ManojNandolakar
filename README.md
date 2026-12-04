@@ -1,77 +1,64 @@
-# MANOJ NANDOLAKAR
+<p align="center">
+  <img src="assets/gitskins-banner.webp" alt="Manoj Nandolakar — GitSkins profile banner" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+%26+ML+Developer;Python+%7C+Machine+Learning;Building+Intelligent+Solutions;Learning+%2C+Building+%2C+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=23\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=AI+%26+ML+Developer;Python+%7C+Machine+Learning;Building+Intelligent+Solutions;Learning+%2C+Building+%2C+Improving)" />
-\</p>
+<h1 align="center">Hi, I'm Manoj Nandolakar 👋</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-38BDF8?style=for-the-badge](https://img.shields.io/badge/Focus-Artificial%20Intelligence-38BDF8?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Field-Machine%20Learning-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Field-Machine%20Learning-8B5CF6?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Learning-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Learning-22C55E?style=for-the-badge)" />
-\</p>
+<p align="center">
+  Computer Science Engineering student | Aspiring AI &amp; ML Engineer
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/ManojNandolakar">
+    <img src="https://img.shields.io/badge/GitHub-ManojNandolakar-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/manoj-nandolakar-1780723b7">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
 ## `> whoami`
 
-I'm a Computer Science Engineering diploma student interested in Artificial Intelligence and Machine Learning.
+I'm a Computer Science Engineering diploma student interested in Artificial Intelligence and Machine Learning. I'm working toward becoming an ML Engineer by learning the fundamentals and building practical projects.
 
-My goal is to become an ML Engineer and build practical intelligent systems that solve real-world problems.
-
-- Currently learning Machine Learning and AI
-- Interested in Deep Learning, Computer Vision and NLP
-- Building practical Python projects
-- Exploring software engineering and AI integration
+- Currently developing my skills in Python and Machine Learning
+- Interested in Computer Vision, Deep Learning and NLP
+- Enjoy building practical software projects and experimenting with new technologies
 
 ## `> tech_stack`
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,html,css,js,flask,opencv,mysql,sqlite,git,github,vscode,anaconda](https://skillicons.dev/icons?i=python,cpp,java,html,css,js,flask,opencv,mysql,sqlite,git,github,vscode,anaconda)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,flask,opencv,mysql,sqlite,git,github,vscode" alt="Technologies" />
+</p>
 
-## `> featured_projects`
+## `> featured_project`
 
 ### WakeGuard
 
-Driver monitoring and drowsiness detection system using computer vision.
+A driver-monitoring and drowsiness-detection project using computer vision.
 
-- Real-time face and eye monitoring
-- Drowsiness and yawning detection
-- Head movement monitoring
-- Flask-based dashboard
+- Monitors facial cues and eye activity
+- Detects drowsiness-related events such as prolonged eye closure and yawning
+- Includes a Flask-based web interface and dashboard
 
-**Repository:** [WakeGuard](https://github.com/ManojNandolakar/WakeGuard)
-
-### More projects coming soon...
+[View WakeGuard on GitHub](https://github.com/ManojNandolakar/WakeGuard)
 
 ## `> github_activity`
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar\&theme=tokyo-night\&hide_border=true\&area=true)" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ManojNandolakar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ManojNandolakar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ManojNandolakar\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-## `> contribution_city`
-
-\<p align="center">
-&#x20; \<!-- Insert the animated Contribution City image generated by GitSkins here -->
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
 ## `> connect`
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ManojNandolakar](https://github.com/ManojNandolakar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-ManojNandolakar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ManojNandolakar-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/manoj-nandolakar-1780723b7](https://linkedin.com/in/manoj-nandolakar-1780723b7)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+- GitHub: [@ManojNandolakar](https://github.com/ManojNandolakar)
+- LinkedIn: [Manoj Nandolakar](https://linkedin.com/in/manoj-nandolakar-1780723b7)
 
-\<p align="center">
-&#x20; \<i>"Building today. Learning every day. Engineering tomorrow."\</i>
-\</p>
+<p align="center">
+  <i>Learning, building, and improving — one project at a time.</i>
+</p>
