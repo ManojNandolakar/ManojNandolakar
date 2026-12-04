@@ -1,64 +1,51 @@
-<p align="center">
-  <img src="assets/gitskins-banner.webp" alt="Manoj Nandolakar — GitSkins profile banner" width="100%" />
-</p>
-
-<h1 align="center">Hi, I'm Manoj Nandolakar 👋</h1>
+## Systems profile
 
 <p align="center">
-  Computer Science Engineering student | Aspiring AI &amp; ML Engineer
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=manojnandolakar"><img src="https://www.gitskins.com/api/section/hero?username=manojnandolakar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258878338%3Fv%3D4" alt="manojnandolakar hero visual" /></a>
 </p>
+
+**Manoj Nandolakar** · Frontend or full-stack engineer
+
+## Runtime notes
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 4
+COMMUNITY   = 0 followers</code></pre>
+
+Building useful things and learning in public.
+
+## Service toolkit
+
+<p><code>manojnandolakar@github:~$ toolbox --list</code></p>
 
 <p align="center">
-  <a href="https://github.com/ManojNandolakar">
-    <img src="https://img.shields.io/badge/GitHub-ManojNandolakar-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/manoj-nandolakar-1780723b7">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
+  <img src="https://www.gitskins.com/api/section/stack?username=manojnandolakar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258878338%3Fv%3D4" alt="manojnandolakar stack visual" />
 </p>
 
-## `> whoami`
+## System signals
 
-I'm a Computer Science Engineering diploma student interested in Artificial Intelligence and Machine Learning. I'm working toward becoming an ML Engineer by learning the fundamentals and building practical projects.
+<table>
+<tr><td align="center"><b>4</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>35</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-- Currently developing my skills in Python and Machine Learning
-- Interested in Computer Vision, Deep Learning and NLP
-- Enjoy building practical software projects and experimenting with new technologies
+## Reliable work
 
-## `> tech_stack`
+- [Jarvis](https://github.com/ManojNandolakar/Jarvis) — Python · 0 stars
+- [WakeGuard](https://github.com/ManojNandolakar/WakeGuard) — Python · 0 stars
+- [ai-in-cheating-detection](https://github.com/ManojNandolakar/ai-in-cheating-detection) — Python · 0 stars
+- [ml-journey](https://github.com/ManojNandolakar/ml-journey) — open source · 0 stars
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,flask,opencv,mysql,sqlite,git,github,vscode" alt="Technologies" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=manojnandolakar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258878338%3Fv%3D4" alt="manojnandolakar heatmap visual" />
 </p>
 
-## `> featured_project`
-
-### WakeGuard
-
-A driver-monitoring and drowsiness-detection project using computer vision.
-
-- Monitors facial cues and eye activity
-- Detects drowsiness-related events such as prolonged eye closure and yawning
-- Includes a Flask-based web interface and dashboard
-
-[View WakeGuard on GitHub](https://github.com/ManojNandolakar/WakeGuard)
-
-## `> github_activity`
+## Open a channel
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ManojNandolakar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojNandolakar&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://www.gitskins.com/api/section/social?username=manojnandolakar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258878338%3Fv%3D4" alt="manojnandolakar social visual" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojNandolakar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
-</p>
+<a href="https://github.com/manojnandolakar">GitHub</a>
 
-## `> connect`
-
-- GitHub: [@ManojNandolakar](https://github.com/ManojNandolakar)
-- LinkedIn: [Manoj Nandolakar](https://linkedin.com/in/manoj-nandolakar-1780723b7)
-
-<p align="center">
-  <i>Learning, building, and improving — one project at a time.</i>
-</p>
+<p align="center"><sub>Manoj Nandolakar · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=manojnandolakar">GitSkins</a></sub></p>
