@@ -97,13 +97,19 @@ I'm a Computer Science Engineering diploma student interested in Artificial Inte
 
 ---
 
-## 🐍 Contribution Activity
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ManojNandolakar/ManojNandolakar/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
+<img
+  src="https://raw.githubusercontent.com/ManojNandolakar/ManojNandolakar/output/github-contribution-grid-snake-dark.svg"
+  alt="Manoj's animated GitHub contribution activity"
+  width="100%"
+/>
 
 </div>
+
 
 ---
 
